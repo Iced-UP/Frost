@@ -1,4 +1,4 @@
-# Nothing Island — Windows 11
+# Nothing Island — Windows 10/11
 
 A lightweight, monochrome, Nothing-inspired top-center island for Windows 11. Built with Python + PySide6.
 
