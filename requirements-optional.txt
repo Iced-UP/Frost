@@ -1,0 +1,3 @@
+# Optional extras - Frost runs without them (run.bat tries to install them and skips on failure)
+numpy>=1.24            # glass theme + visualiser maths
+pyaudiowpatch>=0.2.12  # visualiser reacts to the sound playing on your PC
